@@ -12,10 +12,10 @@ def test_no_even_numbers():
 
 # complete the following test methods
 def test_not_a_list():
-    ### YOUR CODE HERE ###
+    assert max_even_squared("not a list") != list, "the input is not a list"
 
 def test_non_integer_in_list():
-    ### YOUR CODE HERE ###
+    assert max_even_squared([1, 2, "three", 4]) ==  [i**2 for i in [2, 4]], "the output should be the square of the even integers in the list"
 
 def test_empty_list():
-    ### YOUR CODE HERE ###
+    assert max_even_squared([]) == [], "the input list is empty, so the output should also be an empty list"
